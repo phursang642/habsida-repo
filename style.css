@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef2f6;
+}
+
+.main-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CARD */
+.card {
+    width: 1300px;
+    height: 700px;
+    display: flex;
+    background: white;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* LEFT SIDE BACKGROUND */
+.left {
+    width: 50%;
+    background-image: url("bg.jpg");  /* Your background */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* MAIN LOGO ON BACKGROUND */
+.main-logo {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    width: 100px;
+}
+
+/* RIGHT SIDE */
+.right {
+    width: 50%;
+    padding: 40px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: gray;
+    margin: 10px 0 20px 0;
+}
+
+/* Social Buttons */
+.social-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.social-buttons button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    color: white;
+}
+
+.facebook {
+    background: #3b5998;
+}
+
+.linkedin {
+    background: #0077b5;
+}
+
+.social-buttons img {
+    width: 18px;
+}
+
+/* Divider */
+.divider {
+    text-align: center;
+    margin: 20px 0;
+    color: gray;
+}
+
+/* Inputs */
+.form-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.form-group input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+.form-group input:focus {
+    border-color: #CCC;
+    border-left: 4px solid #0077b5
+}
+
+.review-box {
+    width: 300px;
+    margin-top: 10px;
+    padding: 14px;
+    background-color: #eef2f6;
+    border-radius: 6px;
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.5;
+    transition: o.25s ease;
+}
+
+.review-box:hover {
+    color: #333;
+}
+
+/* Radio */
+.radio-group {
+    display: flex;
+    gap: 40px;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    height: 70px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+/* Checkbox */
+.checkbox {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.terms-link {
+    color: #3698FB;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.terms-link:hover {
+    text-decoration: underline;
+}
+
+/* Create Button */
+.create-btn {
+    background: #4a90e2;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 200px;
+    cursor: pointer;
+}
