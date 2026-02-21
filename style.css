@@ -109,7 +109,7 @@ body {
     border-color: #CCC;
     border-left: 4px solid #0077b5
 }
-
+/*  
 .review-box {
     width: 300px;
     margin-top: 10px;
@@ -124,7 +124,7 @@ body {
 
 .review-box:hover {
     color: #333;
-}
+ */
 
 /* Radio */
 .radio-group {
@@ -167,4 +167,39 @@ textarea {
     padding: 12px;
     width: 200px;
     cursor: pointer;
+}
+
+.group {
+  display: flex;
+  gap: 4px;
+}
+.group .info {
+  width: 14px;
+  height: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid gray;
+  border-radius: 50%;
+  position: relative;
+}
+
+.group .info .review-box {
+    display: none;
+    width: 300px;
+    margin-top: 10px;
+    padding: 14px;
+    background-color: #eef2f6;
+    border-radius: 6px;
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.5;
+    transition: o.25s ease;
+    position: absolute;
+    top: 10px;
+    /* left: 10px; */
+}
+
+.group .info:hover .review-box {
+    display: block;
 }
